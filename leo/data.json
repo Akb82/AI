@@ -210,7 +210,7 @@
   "date": "2026-11-02"
  },
  "club_model": {
-  "updated": "2026-11-06",
+  "updated": "2026-12-14",
   "constellation": {
    "wave1": {
     "satellites": 48,
@@ -249,15 +249,6 @@
     "Мехико": 96,
     "Анкара": 100
    }
-  },
-  "capacity_over_country_gbps_dl_ul": {
-   "Казахстан": "134/34",
-   "Бразилия": "110/28",
-   "Турция": "96/24",
-   "Индонезия": "92/22",
-   "Мексика": "92/22",
-   "Саудовская Аравия": "72/18",
-   "Узбекистан": "86/22"
   },
   "cost_per_gb_usd": {
    "util_100": "0.09-0.14",
@@ -307,6 +298,150 @@
    "2030-31": "серия 48",
    "2031-32": "волна 2"
   },
-  "status": "предложение, не договорённости"
+  "status": "предложение, не договорённости",
+  "capacity_per_country": {
+   "method": "сутки, шаг 1 мин, суша страны на сетке 0,25°; угол ≥25°; спутник 48/12 Гбит/с вниз/вверх; доля = ёмкость спутника × площадь страны в пятне / площадь всех членов клуба в пятне; страна < ~16 тыс. км² не принимает спутник целиком",
+   "constellations": {
+    "48": "Walker 48/8/1, 53°, 1200 км",
+    "84": "48@53° + 24@30° (4×6) + 12@0°"
+   },
+   "uplink": "в 4 раза меньше значения вниз",
+   "fleet_useful_to_members_pct": {
+    "48": 38,
+    "84": 40
+   },
+   "kazakhstan_share_if_KG_TJ_TM_join_84": 62,
+   "allocation_rule": "физика — потолок; делить по договору по формуле Intelsat (доля капитала = доля ёмкости), не по площади",
+   "gbps_down": {
+    "Казахстан": {
+     "area_tkm2": 2717,
+     "sats_in_view_84": 3.6,
+     "ceiling_dl_gbps_84": 167,
+     "share_by_area_dl_gbps_48": 71,
+     "share_by_area_dl_gbps_84": 76,
+     "share_p5_dl_gbps_84": 54
+    },
+    "Саудовская Аравия": {
+     "area_tkm2": 1929,
+     "sats_in_view_84": 3.4,
+     "ceiling_dl_gbps_84": 160,
+     "share_by_area_dl_gbps_48": 49,
+     "share_by_area_dl_gbps_84": 94,
+     "share_p5_dl_gbps_84": 50
+    },
+    "Бразилия": {
+     "area_tkm2": 8497,
+     "sats_in_view_84": 8.4,
+     "ceiling_dl_gbps_84": 392,
+     "share_by_area_dl_gbps_48": 125,
+     "share_by_area_dl_gbps_84": 340,
+     "share_p5_dl_gbps_84": 276
+    },
+    "Индонезия": {
+     "area_tkm2": 1883,
+     "sats_in_view_84": 7.5,
+     "ceiling_dl_gbps_84": 345,
+     "share_by_area_dl_gbps_48": 96,
+     "share_by_area_dl_gbps_84": 279,
+     "share_p5_dl_gbps_84": 207
+    },
+    "Мексика": {
+     "area_tkm2": 1959,
+     "sats_in_view_84": 4.4,
+     "ceiling_dl_gbps_84": 190,
+     "share_by_area_dl_gbps_48": 106,
+     "share_by_area_dl_gbps_84": 187,
+     "share_p5_dl_gbps_84": 144
+    },
+    "Турция": {
+     "area_tkm2": 782,
+     "sats_in_view_84": 3.1,
+     "ceiling_dl_gbps_84": 142,
+     "share_by_area_dl_gbps_48": 46,
+     "share_by_area_dl_gbps_84": 51,
+     "share_p5_dl_gbps_84": 22
+    },
+    "Узбекистан": {
+     "area_tkm2": 448,
+     "sats_in_view_84": 2.7,
+     "ceiling_dl_gbps_84": 126,
+     "share_by_area_dl_gbps_48": 15,
+     "share_by_area_dl_gbps_84": 23,
+     "share_p5_dl_gbps_84": 7
+    },
+    "Азербайджан": {
+     "area_tkm2": 85,
+     "sats_in_view_84": 2.1,
+     "ceiling_dl_gbps_84": 93,
+     "share_by_area_dl_gbps_48": 2,
+     "share_by_area_dl_gbps_84": 3,
+     "share_p5_dl_gbps_84": 1
+    },
+    "Вьетнам": {
+     "area_tkm2": 331,
+     "sats_in_view_84": 3.5,
+     "ceiling_dl_gbps_84": 162,
+     "share_by_area_dl_gbps_48": 15,
+     "share_by_area_dl_gbps_84": 36,
+     "share_p5_dl_gbps_84": 16
+    },
+    "Таиланд": {
+     "area_tkm2": 515,
+     "sats_in_view_84": 3.7,
+     "ceiling_dl_gbps_84": 170,
+     "share_by_area_dl_gbps_48": 23,
+     "share_by_area_dl_gbps_84": 55,
+     "share_p5_dl_gbps_84": 24
+    },
+    "Малайзия": {
+     "area_tkm2": 328,
+     "sats_in_view_84": 4.1,
+     "ceiling_dl_gbps_84": 190,
+     "share_by_area_dl_gbps_48": 10,
+     "share_by_area_dl_gbps_84": 30,
+     "share_p5_dl_gbps_84": 17
+    },
+    "Египет": {
+     "area_tkm2": 1000,
+     "sats_in_view_84": 2.8,
+     "ceiling_dl_gbps_84": 130,
+     "share_by_area_dl_gbps_48": 33,
+     "share_by_area_dl_gbps_84": 62,
+     "share_p5_dl_gbps_84": 22
+    },
+    "ЮАР": {
+     "area_tkm2": 1226,
+     "sats_in_view_84": 4.0,
+     "ceiling_dl_gbps_84": 144,
+     "share_by_area_dl_gbps_48": 88,
+     "share_by_area_dl_gbps_84": 144,
+     "share_p5_dl_gbps_84": 98
+    },
+    "Аргентина": {
+     "area_tkm2": 2794,
+     "sats_in_view_84": 4.2,
+     "ceiling_dl_gbps_84": 197,
+     "share_by_area_dl_gbps_48": 104,
+     "share_by_area_dl_gbps_84": 130,
+     "share_p5_dl_gbps_84": 98
+    },
+    "Монголия": {
+     "area_tkm2": 1562,
+     "sats_in_view_84": 3.0,
+     "ceiling_dl_gbps_84": 140,
+     "share_by_area_dl_gbps_48": 88,
+     "share_by_area_dl_gbps_84": 90,
+     "share_p5_dl_gbps_84": 66
+    },
+    "Катар": {
+     "area_tkm2": 10,
+     "sats_in_view_84": 1.7,
+     "ceiling_dl_gbps_84": 50,
+     "share_by_area_dl_gbps_48": 0,
+     "share_by_area_dl_gbps_84": 1,
+     "share_p5_dl_gbps_84": 0
+    }
+   }
+  }
  }
 }
