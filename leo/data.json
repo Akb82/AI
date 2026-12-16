@@ -210,7 +210,7 @@
   "date": "2026-11-02"
  },
  "club_model": {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "constellation": {
    "wave1": {
     "satellites": 48,
@@ -442,6 +442,61 @@
      "share_p5_dl_gbps_84": 0
     }
    }
-  }
+  },
+  "criterion": "выключатель связи не у чужого государства; подписи под Artemis Accords или ILRS членству не мешают"
+ },
+ "news_2026_12": {
+  "kazsat_3r": {
+   "date": "2026-12-08",
+   "supplier": "CGWIC (Китай), аппарат CAST, запуск и наземное управление CGWIC",
+   "band": "Ku",
+   "coverage": "Казахстан и соседи",
+   "note": "первый китайский спутник связи у Казахстана; KazSat-3 до 2029",
+   "source": "https://kz.kursiv.media/en/2026-12-08/engk-nknk-kazakhstan-to-procure-a-communications-satellite-from-china-for-the-first-time/"
+  },
+  "artemis_accords": {
+   "date": "2026-12-13",
+   "signatory_number": 79,
+   "signed_by": "Ж. Мадиев, на полях G20, Майами-Бич",
+   "also_signed": {
+    "Türkiye": "2026-08-31",
+    "Uzbekistan": "2026-10-19"
+   },
+   "source": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+  },
+  "ilrs": {
+   "date": "2024-07-03",
+   "note": "Казахстан — 12-я страна китайской лунной станции ILRS",
+   "source": "https://spacenews.com/?p=466057"
+  },
+  "eo_constellation": {
+   "announced": "2026-09",
+   "by": "Ж. Мадиев, Space Days",
+   "satellites_2030": 9,
+   "possible": 14,
+   "partners": [
+    "Монголия",
+    "Конго",
+    "Нигерия"
+   ],
+   "open_to_partners": true
+  },
+  "market_2027": {
+   "amazon_leo": {
+    "distributor": "Kazakhtelecom",
+    "gateways": {
+     "строятся": [
+      "Акколь",
+      "Алатау"
+     ],
+     "план": [
+      "Атырау"
+     ]
+    },
+    "target_households": 120000
+   },
+   "qianfan": "Shanghai Spacecom, вход в 2027"
+  },
+  "saudi_nsg": "на 2026-12-16 решение о партнёре по LEO не объявлено"
  }
 }
